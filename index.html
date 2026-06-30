@@ -1,0 +1,472 @@
+<!-- FILE NAME: index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Radha 🖤🌹</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+overflow:hidden;
+height:100vh;
+background:linear-gradient(-45deg,#000000,#111111,#ff1493,#000000);
+background-size:400% 400%;
+animation:bg 15s ease infinite;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.slide{
+display:none;
+position:absolute;
+width:100%;
+height:100%;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:30px;
+text-align:center;
+animation:fade 1s;
+}
+
+.active{
+display:flex;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+padding:40px;
+border-radius:30px;
+max-width:850px;
+color:white;
+box-shadow:0 0 40px rgba(255,20,147,.4);
+}
+
+h1{
+font-size:52px;
+margin-bottom:20px;
+color:#ff69b4;
+}
+
+p{
+font-size:22px;
+line-height:1.8;
+}
+
+button{
+margin-top:25px;
+padding:15px 35px;
+border:none;
+border-radius:40px;
+background:#ff1493;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.floating{
+position:absolute;
+animation:float 8s linear infinite;
+font-size:24px;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-10vh);
+opacity:0;
+}
+}
+
+#yesBtn{
+position:absolute;
+}
+
+</style>
+</head>
+<body>
+
+<!-- Slide 1 -->
+
+<div class="slide active">
+<div class="card">
+
+<h1>🖤 Hey Radha 🌹</h1>
+
+<p>
+Warning ⚠️
+
+This website contains
+dangerous levels of appreciation,
+compliments and questionable humor. 😂
+</p>
+
+<button onclick="nextSlide()">
+Continue 😎
+</button>
+
+</div>
+</div>
+
+<!-- Slide 2 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>😂 Breaking News</h1>
+
+<p>
+
+Scientists have officially confirmed that
+talking to Radha improves mood by 97%.
+
+The remaining 3% is because people miss her when she leaves. 😭
+
+</p>
+
+<button onclick="nextSlide()">
+Interesting 🤔
+</button>
+
+</div>
+</div>
+
+<!-- Slide 3 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>🌹 Black Rose Queen</h1>
+
+<p>
+
+Most people like normal roses.
+
+You like black roses.
+
+Which honestly makes you cooler than most people already. 😌
+
+</p>
+
+<button onclick="nextSlide()">
+Continue 🖤
+</button>
+
+</div>
+</div>
+
+<!-- Slide 4 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>✨ Official Facts</h1>
+
+<p>
+
+Funny ✔️<br>
+Smart ✔️<br>
+Kind ✔️<br>
+Interesting ✔️<br>
+Slightly dangerous because you're too awesome ✔️
+
+</p>
+
+<button onclick="nextSlide()">
+Next 💖
+</button>
+
+</div>
+</div>
+
+<!-- Slide 5 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>😌 Your Vibe</h1>
+
+<p>
+
+There are people you talk to.
+
+Then there are people who make conversations enjoyable.
+
+You're definitely the second type.
+
+</p>
+
+<button onclick="nextSlide()">
+Continue 🌹
+</button>
+
+</div>
+</div>
+
+<!-- Slide 6 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>🌎 Online Friendship Magic</h1>
+
+<p>
+
+It's funny how someone from far away
+can become important without even trying.
+
+Yet somehow...
+here we are. 💖
+
+</p>
+
+<button onclick="nextSlide()">
+Continue ✨
+</button>
+
+</div>
+</div>
+
+<!-- Slide 7 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>🤣 Investigation Report</h1>
+
+<p>
+
+After extensive research:
+
+Radha has been found guilty of being too cool.
+
+Punishment:
+
+Unlimited compliments. 😂
+
+</p>
+
+<button onclick="nextSlide()">
+Accept 😆
+</button>
+
+</div>
+</div>
+
+<!-- Slide 8 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>🤔 Important Question</h1>
+
+<p>
+
+Should Ajvesh stop appreciating Radha?
+
+</p>
+
+<button onclick="nextSlide()">
+Never 🖤
+</button>
+
+<button id="yesBtn">
+Yes 😏
+</button>
+
+</div>
+</div>
+
+<!-- Slide 9 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>🌹 Things I Like About You</h1>
+
+<p>
+
+🖤 Your vibe<br>
+😂 Your humor<br>
+✨ Your uniqueness<br>
+💖 Your personality<br>
+🌹 The way you make conversations interesting
+
+</p>
+
+<button onclick="nextSlide()">
+Continue 💫
+</button>
+
+</div>
+</div>
+
+<!-- Slide 10 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>💌 Dear Radha </h1>
+
+<p>
+
+I genuinely enjoy talking to you.
+
+You're funny,
+kind,
+interesting,
+
+and honestly a refreshing person to know.
+
+Never underestimate your value.
+
+</p>
+
+<button onclick="nextSlide()">
+One Last Thing ❤️
+</button>
+
+</div>
+</div>
+
+<!-- Slide 11 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>📜 Friendship Contract</h1>
+
+<p>
+
+Rule 1:
+Radha is not allowed to doubt how awesome she is.
+
+Rule 2:
+If she does...
+
+Rule 1 applies again. 😂
+
+</p>
+
+<button onclick="nextSlide()">
+I Agree 😆
+</button>
+
+</div>
+</div>
+
+<!-- Slide 12 -->
+
+<div class="slide">
+<div class="card">
+
+<h1>🖤 Radha 🖤</h1>
+
+<p>
+
+Thank you for being yourself.
+
+The world needs more people
+with your energy,
+your kindness
+and your humor.
+
+Stay amazing. 🌹💖
+
+<br><br>
+
+— Ajvesh
+
+</p>
+
+</div>
+</div>
+
+<script>
+
+let slides=document.querySelectorAll(".slide");
+let current=0;
+
+function nextSlide(){
+
+slides[current].classList.remove("active");
+current++;
+
+if(current<slides.length){
+slides[current].classList.add("active");
+}
+
+}
+
+/* Running button */
+
+let yesBtn=document.getElementById("yesBtn");
+
+yesBtn.addEventListener("mouseover",()=>{
+
+yesBtn.style.left=Math.random()*80+"vw";
+yesBtn.style.top=Math.random()*80+"vh";
+
+});
+
+/* Floating effects */
+
+setInterval(()=>{
+
+let item=document.createElement("div");
+
+item.classList.add("floating");
+
+item.innerHTML=["🖤","🌹","💖","✨","😂"][Math.floor(Math.random()*5)];
+
+item.style.left=Math.random()*100+"vw";
+
+document.body.appendChild(item);
+
+setTimeout(()=>{
+item.remove();
+},8000);
+
+},350);
+
+</script>
+
+</body>
+</html>
